@@ -54,6 +54,7 @@ app.MapGet("/weatherforecast", () =>
 .WithName("GetWeatherForecast");
 
 app.MapHelloWorldEndpoints();
+app.MapProductsEndpoints();
 
 app.MapDefaultEndpoints();
 
